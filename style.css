@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+/* Full screen layout */
+.main{
+    height:100vh;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding:60px;
+}
+
+/* Left content */
+.content{
+    max-width:500px;
+}
+
+.content h1{
+    font-size:42px;
+    color:#1f2937;
+    margin-bottom:20px;
+}
+
+.content p{
+    font-size:18px;
+    color:#6b7280;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+/* Buttons */
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.buttons a,
+.buttons button{
+    padding:12px 24px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+/* Flat colors */
+.buttons a{
+    background:#6366f1;
+}
+
+.buttons button{
+    background:#10b981;
+}
+
+.buttons a:hover,
+.buttons button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Right image */
+.image img{
+    width:500px;
+    max-width:100%;
+}
+
+/* Responsive */
+@media(max-width:900px){
+    .main{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .buttons{
+        justify-content:center;
+    }
+}
